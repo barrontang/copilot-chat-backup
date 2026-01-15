@@ -1,0 +1,9 @@
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Optional: Uncomment if you want to avoid committing the large embedding files
+# copilot-chats/copilot-storage/commandEmbeddings.json
+# copilot-chats/copilot-storage/settingEmbeddings.json

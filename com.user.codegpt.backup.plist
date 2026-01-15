@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.codegpt.backup</string>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/tangjiubin/how_to_record_codegpt_chat_on_vsc/save_codegpt_chats.sh</string>
+    </array>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>StartInterval</key>
+    <integer>3600</integer>
+    
+    <key>StandardOutPath</key>
+    <string>/Users/tangjiubin/how_to_record_codegpt_chat_on_vsc/launchd.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/tangjiubin/how_to_record_codegpt_chat_on_vsc/launchd.error.log</string>
+</dict>
+</plist>
