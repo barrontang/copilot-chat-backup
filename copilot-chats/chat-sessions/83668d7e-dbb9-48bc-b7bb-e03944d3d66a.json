@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "requesterUsername": "barrontang",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/17673266",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "83668d7e-dbb9-48bc-b7bb-e03944d3d66a",
+  "creationDate": 1768480891496,
+  "isImported": false,
+  "lastMessageDate": 1768480891496
+}

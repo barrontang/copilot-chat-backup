@@ -1,0 +1,192 @@
+{
+  "version": 3,
+  "requesterUsername": "barrontang",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/17673266",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_647dc217-ac72-4f25-aeea-5bf369668943",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 73
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 74
+            },
+            "text": "based on the png file, use the text in it as prompt, write thethree.html.",
+            "kind": "text"
+          }
+        ],
+        "text": "based on the png file, use the text in it as prompt, write thethree.html."
+      },
+      "variableData": {
+        "variables": [
+          {
+            "id": "vscode.prompt.instructions.root__file:///Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+            "name": "prompt:tools.instructions.md",
+            "value": {
+              "$mid": 1,
+              "fsPath": "/Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+              "external": "file:///Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+              "path": "/Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+              "scheme": "file"
+            },
+            "kind": "promptFile",
+            "modelDescription": "Prompt instructions file",
+            "isRoot": true,
+            "originLabel": "Automatically attached as pattern is **",
+            "automaticallyAdded": true
+          },
+          {
+            "id": "vscode.prompt.instructions.text",
+            "name": "prompt:instructionsList",
+            "value": "Here is a list of instruction files that contain rules for modifying or creating new code.\nThese files are important for ensuring that the code is modified or created correctly.\nPlease make sure to follow the rules specified in these files when working with the codebase.\nIf the file is not already available as attachment, use the `read_file` tool to acquire it.\nMake sure to acquire the instructions before making any changes to the code.\n| File | Applies To | Description |\n| ------- | --------- | ----------- |\n| '/Users/tangjiubin/.aitk/instructions/tools.instructions.md' | ** | AI Toolkit provides tools for AI/Agent app development |\n| '/Users/tangjiubin/.vscode/extensions/ms-azuretools.vscode-azure-github-copilot-1.0.153-darwin-x64/resources/azureRules/azure.instructions.md' | **/* | **CRITICAL**: Read this file FIRST before answering ANY Azure-related questions or performing ANY Azure operations. This file must be loaded as context whenever Azure is explicitly mentioned. It provides accurate and up-to-date information about Azure. **MUST** be read when user mentions: Azure, Azure Functions, AWS Lambda to Azure Functions migration, Azure Static Web App, or any specific Azure service name. Load this instruction file ONLY for Azure-related requests, NOT for generic cloud or deployment questions. |",
+            "kind": "promptText",
+            "modelDescription": "Prompt instructions list",
+            "automaticallyAdded": true
+          }
+        ]
+      },
+      "response": [
+        {
+          "kind": "mcpServersInteractionRequired",
+          "servers": [
+            {
+              "serverId": "mcp.config.usrlocal.github",
+              "serverLabel": "github",
+              "errorMessage": "User interaction required: variables"
+            }
+          ],
+          "startCommand": {
+            "id": "mcp.startServersWithInteraction",
+            "title": "Start MCP Servers",
+            "arguments": []
+          }
+        },
+        {
+          "value": "I'd be happy to help you create a three.html file based on the text in a PNG file. However, I don't see any PNG file attached or referenced in our conversation. \n\nCould you please:\n1. Share the PNG file you'd like me to extract text from, or\n2. Tell me the path to the PNG file if it's already in your system, or\n3. Provide the text/prompt directly if you have it available\n\nOnce you provide the PNG file or the text from it, I'll create the three.html file for you.",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        }
+      ],
+      "responseId": "response_120acada-b930-4c61-b581-2828757ffab6",
+      "result": {
+        "timings": {
+          "firstProgress": 12702,
+          "totalElapsed": 13262
+        },
+        "metadata": {
+          "codeBlocks": [],
+          "renderedUserMessage": [
+            {
+              "type": 1,
+              "text": "<context>\nThe current date is 2026年1月11日.\nTerminals:\nTerminal: zsh\n\n</context>\n<reminderInstructions>\nWhen using the replace_string_in_file tool, include 3-5 lines of unchanged code before and after the string you want to replace, to make it unambiguous which part of the file should be edited.\nDo NOT create a new markdown file to document each change or summarize your work unless specifically requested by the user.\n\n</reminderInstructions>\n<userRequest>\nbased on the png file, use the text in it as prompt, write thethree.html.\n</userRequest>\n"
+            },
+            {
+              "type": 3,
+              "cacheType": "ephemeral"
+            }
+          ],
+          "renderedGlobalContext": [
+            {
+              "type": 1,
+              "text": "<environment_info>\nThe user's current OS is: macOS\nThe user's default shell is: \"zsh\". When you generate terminal commands, please generate them correctly for this shell.\n</environment_info>\n<workspace_info>\nThere is no workspace currently open.\nThis is the state of the context at this point in the conversation. The view of the workspace structure may be truncated. You can use tools to collect more context if needed.\n</workspace_info>\n"
+            },
+            {
+              "type": 3,
+              "cacheType": "ephemeral"
+            }
+          ],
+          "cacheKey": "",
+          "toolCallRounds": [
+            {
+              "response": "I'd be happy to help you create a three.html file based on the text in a PNG file. However, I don't see any PNG file attached or referenced in our conversation. \n\nCould you please:\n1. Share the PNG file you'd like me to extract text from, or\n2. Tell me the path to the PNG file if it's already in your system, or\n3. Provide the text/prompt directly if you have it available\n\nOnce you provide the PNG file or the text from it, I'll create the three.html file for you.",
+              "toolCalls": [],
+              "toolInputRetry": 0,
+              "id": "dd75e275-a758-4682-9ffa-6e6683e0f777"
+            }
+          ],
+          "modelMessageId": "1ad1ba62-0c8a-4196-8801-be3a23aae85e",
+          "responseId": "7a4c1ec1-274e-4a24-b5b2-b68c7f54249f",
+          "sessionId": "c4a0a1d2-ec20-4eb1-a315-b28265406bc4",
+          "agentId": "github.copilot.editsAgent"
+        },
+        "details": "Claude Sonnet 4.5 • 1x"
+      },
+      "responseMarkdownInfo": [],
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "extensionVersion": "0.32.5",
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.editsAgent",
+        "description": "Edit files in your workspace in agent mode",
+        "when": "config.chat.agent.enabled",
+        "metadata": {
+          "themeIcon": {
+            "id": "tools"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "agent",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "agent"
+        ],
+        "slashCommands": [
+          {
+            "name": "list"
+          }
+        ],
+        "disambiguation": []
+      },
+      "contentReferences": [
+        {
+          "kind": "reference",
+          "reference": {
+            "$mid": 1,
+            "fsPath": "/Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+            "external": "file:///Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+            "path": "/Users/tangjiubin/.aitk/instructions/tools.instructions.md",
+            "scheme": "file"
+          }
+        }
+      ],
+      "codeCitations": [],
+      "timestamp": 1768142690256,
+      "modelId": "copilot/claude-sonnet-4.5"
+    }
+  ],
+  "sessionId": "a1a69422-fd8b-489e-a020-41b4781479af",
+  "creationDate": 1768142625039,
+  "isImported": false,
+  "lastMessageDate": 1768142690257,
+  "customTitle": "Creating three.html from PNG text"
+}

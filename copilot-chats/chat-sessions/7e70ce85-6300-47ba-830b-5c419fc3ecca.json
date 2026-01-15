@@ -1,0 +1,892 @@
+{
+  "version": 3,
+  "requesterUsername": "barrontang",
+  "requesterAvatarIconUri": {
+    "$mid": 1,
+    "path": "/u/17673266",
+    "scheme": "https",
+    "authority": "avatars.githubusercontent.com",
+    "query": "v=4"
+  },
+  "responderUsername": "GitHub Copilot",
+  "responderAvatarIconUri": {
+    "id": "copilot"
+  },
+  "initialLocation": "panel",
+  "requests": [
+    {
+      "requestId": "request_b8ff115b-6bce-4966-8829-88fb130b0e54",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 51
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 52
+            },
+            "text": "how to active extentions when modify settings.jason",
+            "kind": "text"
+          }
+        ],
+        "text": "how to active extentions when modify settings.jason"
+      },
+      "variableData": {
+        "variables": []
+      },
+      "response": [
+        {
+          "value": "To activate extensions when modifying settings.json, you need to understand that VS Code extensions are typically activated automatically based on their activation events defined in their package.json. However, here are the main ways to control extension activation through settings:\n\n## Step-by-step approach:\n\n1. **Enable/disable extensions globally or per workspace**\n2. **Configure extension-specific settings**\n3. **Set up activation events through workspace configuration**\n\n### [settings.json](untitled://untitled/settings.json)\n\nConfigure extension activation and settings in your VS Code settings file.\n\n````json\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "id": "2bf248c0-dd42-483f-86cb-a8e87aed1793",
+          "kind": "undoStop"
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/settings.json",
+            "external": "untitled://untitled/settings.json",
+            "path": "/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "isEdit": true
+        },
+        {
+          "value": "{\n  // Enable/disable extensions\n  \"extensions.autoUpdate\": true,\n  \"extensions.autoCheckUpdates\": true,\n  \n  // Disable specific extensions\n  \"extensions.ignoreRecommendations\": false,\n  \n  // Workspace-specific extension recommendations\n  \"extensions.showRecommendationsOnlyOnDemand\": false,\n  \n  // Language-specific activations\n  \"files.associations\": {\n    \"*.custom\": \"javascript\"\n  },\n  \n  // Extension-specific settings (examples)\n  \"python.defaultInterpreterPath\": \"/usr/bin/python3\",\n  \"eslint.enable\": true,\n  \"prettier.enable\": true,\n  \n  // Workspace extensions (if in workspace settings)\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"esbenp.prettier-vscode\"\n  ]\n}\n````\n\n### [extensions.json](untitled://untitled/.vscode/extensions.json)\n\nCreate an extensions.json file to recommend specific extensions for the workspace.\n\n````json\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/settings.json",
+            "external": "untitled://untitled/settings.json",
+            "path": "/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "{\n  // Enable/disable extensions\n  \"extensions.autoUpdate\": true,\n  \"extensions.autoCheckUpdates\": true,\n  \n  // Disable specific extensions\n  \"extensions.ignoreRecommendations\": false,\n  \n  // Workspace-specific extension recommendations\n  \"extensions.showRecommendationsOnlyOnDemand\": false,\n  \n  // Language-specific activations\n  \"files.associations\": {\n    \"*.custom\": \"javascript\"\n  },\n  \n  // Extension-specific settings (examples)\n  \"python.defaultInterpreterPath\": \"/usr/bin/python3\",\n  \"eslint.enable\": true,\n  \"prettier.enable\": true,\n  \n  // Workspace extensions (if in workspace settings)\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"esbenp.prettier-vscode\"\n  ]\n}\n",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        },
+        {
+          "id": "66ef372d-677a-4d7f-9b7c-6908b6b90b66",
+          "kind": "undoStop"
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "untitled://untitled/.vscode/extensions.json",
+            "path": "/.vscode/extensions.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "isEdit": true
+        },
+        {
+          "value": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-vscode.vscode-typescript-next\",\n    \"esbenp.prettier-vscode\"\n  ],\n  \"unwantedRecommendations\": [\n    \"extension.id.to.exclude\"\n  ]\n}\n````\n\n**Note**: Extensions activate automatically based on their defined activation events (file types, commands, etc.). Settings.json controls their behavior once activated, but doesn't directly trigger activation beyond file associations and language configurations.",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "untitled://untitled/.vscode/extensions.json",
+            "path": "/.vscode/extensions.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-vscode.vscode-typescript-next\",\n    \"esbenp.prettier-vscode\"\n  ],\n  \"unwantedRecommendations\": [\n    \"extension.id.to.exclude\"\n  ]\n}\n",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        }
+      ],
+      "responseId": "response_ca5a200f-6159-427e-b03b-9916bc1b1adf",
+      "result": {
+        "timings": {
+          "firstProgress": 1926,
+          "totalElapsed": 11485
+        },
+        "metadata": {
+          "edits": {
+            "workingSet": [],
+            "promptInstructions": [],
+            "request": "\n<reminder>\nAvoid repeating existing code, instead use a line comment with `...existing code...` to represent regions of unchanged code.\nThe code block for each file being edited must start with a comment containing the filepath. This includes Markdown code blocks.\nFor existing files, make sure the filepath exactly matches the filepath of the original file.\nWhen suggesting to create new files, pick a location inside `untitled://untitled`.\n</reminder>\n<prompt>\nhow to active extentions when modify settings.jason\n</prompt>\n",
+            "response": "To activate extensions when modifying settings.json, you need to understand that VS Code extensions are typically activated automatically based on their activation events defined in their package.json. However, here are the main ways to control extension activation through settings:\n\n## Step-by-step approach:\n\n1. **Enable/disable extensions globally or per workspace**\n2. **Configure extension-specific settings**\n3. **Set up activation events through workspace configuration**\n\n### untitled://untitled/settings.json\n\nConfigure extension activation and settings in your VS Code settings file.\n\n````json\n// filepath: untitled://untitled/settings.json\n{\n  // Enable/disable extensions\n  \"extensions.autoUpdate\": true,\n  \"extensions.autoCheckUpdates\": true,\n  \n  // Disable specific extensions\n  \"extensions.ignoreRecommendations\": false,\n  \n  // Workspace-specific extension recommendations\n  \"extensions.showRecommendationsOnlyOnDemand\": false,\n  \n  // Language-specific activations\n  \"files.associations\": {\n    \"*.custom\": \"javascript\"\n  },\n  \n  // Extension-specific settings (examples)\n  \"python.defaultInterpreterPath\": \"/usr/bin/python3\",\n  \"eslint.enable\": true,\n  \"prettier.enable\": true,\n  \n  // Workspace extensions (if in workspace settings)\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"esbenp.prettier-vscode\"\n  ]\n}\n````\n\n### untitled://untitled/.vscode/extensions.json\n\nCreate an extensions.json file to recommend specific extensions for the workspace.\n\n````json\n// filepath: untitled://untitled/.vscode/extensions.json\n{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-vscode.vscode-typescript-next\",\n    \"esbenp.prettier-vscode\"\n  ],\n  \"unwantedRecommendations\": [\n    \"extension.id.to.exclude\"\n  ]\n}\n````\n\n**Note**: Extensions activate automatically based on their defined activation events (file types, commands, etc.). Settings.json controls their behavior once activated, but doesn't directly trigger activation beyond file associations and language configurations."
+          },
+          "codeBlocks": [
+            {
+              "code": "{\n  // Enable/disable extensions\n  \"extensions.autoUpdate\": true,\n  \"extensions.autoCheckUpdates\": true,\n  \n  // Disable specific extensions\n  \"extensions.ignoreRecommendations\": false,\n  \n  // Workspace-specific extension recommendations\n  \"extensions.showRecommendationsOnlyOnDemand\": false,\n  \n  // Language-specific activations\n  \"files.associations\": {\n    \"*.custom\": \"javascript\"\n  },\n  \n  // Extension-specific settings (examples)\n  \"python.defaultInterpreterPath\": \"/usr/bin/python3\",\n  \"eslint.enable\": true,\n  \"prettier.enable\": true,\n  \n  // Workspace extensions (if in workspace settings)\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"esbenp.prettier-vscode\"\n  ]\n}\n",
+              "resource": {
+                "$mid": 1,
+                "fsPath": "/settings.json",
+                "external": "untitled://untitled/settings.json",
+                "path": "/settings.json",
+                "scheme": "untitled",
+                "authority": "untitled"
+              },
+              "language": "json",
+              "markdownBeforeBlock": "To activate extensions when modifying settings.json, you need to understand that VS Code extensions are typically activated automatically based on their activation events defined in their package.json. However, here are the main ways to control extension activation through settings:\n\n## Step-by-step approach:\n\n1. **Enable/disable extensions globally or per workspace**\n2. **Configure extension-specific settings**\n3. **Set up activation events through workspace configuration**\n\n### [settings.json](untitled://untitled/settings.json)\n\nConfigure extension activation and settings in your VS Code settings file.\n\n"
+            },
+            {
+              "code": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-vscode.vscode-typescript-next\",\n    \"esbenp.prettier-vscode\"\n  ],\n  \"unwantedRecommendations\": [\n    \"extension.id.to.exclude\"\n  ]\n}\n",
+              "resource": {
+                "$mid": 1,
+                "fsPath": "/.vscode/extensions.json",
+                "external": "untitled://untitled/.vscode/extensions.json",
+                "path": "/.vscode/extensions.json",
+                "scheme": "untitled",
+                "authority": "untitled"
+              },
+              "language": "json",
+              "markdownBeforeBlock": "\n### [extensions.json](untitled://untitled/.vscode/extensions.json)\n\nCreate an extensions.json file to recommend specific extensions for the workspace.\n\n"
+            }
+          ],
+          "modelMessageId": "2d9d9953-a73d-4ee1-9bf1-444f2c63601c",
+          "responseId": "c8165962-b52c-47b1-90aa-cabce6ea9094",
+          "sessionId": "7b3854d8-9cf8-49bb-a916-bfb0e0b4ec5a",
+          "agentId": "github.copilot.editingSession"
+        }
+      },
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.editingSession",
+        "description": "Edit files in your workspace",
+        "when": "!config.chat.edits2.enabled",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "edit"
+        ],
+        "slashCommands": [],
+        "disambiguation": []
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1757239807549
+    },
+    {
+      "requestId": "request_e9ccc92e-6187-43ee-bd63-045b99f5f815",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 36
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 37
+            },
+            "text": "how to open github copilot for azure",
+            "kind": "text"
+          }
+        ],
+        "text": "how to open github copilot for azure"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.viewport",
+            "name": "file:markov_chain.py",
+            "value": {
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/Users/tangjiubin/markov_chain.py",
+                "external": "file:///Users/tangjiubin/markov_chain.py",
+                "path": "/Users/tangjiubin/markov_chain.py",
+                "scheme": "file"
+              },
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 11,
+                "endColumn": 19
+              }
+            },
+            "modelDescription": "User's current visible code"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "I understand you want to enable GitHub Copilot for Azure development. Since you have a Python file, I'll show you how to configure VS Code settings to activate GitHub Copilot and Azure extensions.\n\n## Step-by-step approach:\n\n1. **Configure GitHub Copilot extension settings**\n2. **Enable Azure extensions**\n3. **Set up language-specific configurations for better Copilot suggestions**\n\n### [settings.json](untitled://untitled/.vscode/settings.json)\n\nCreate a workspace settings file to configure GitHub Copilot and Azure extensions.\n\n````json\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "id": "e337a378-d5ee-42f6-978f-58c075e11b96",
+          "kind": "undoStop"
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/settings.json",
+            "external": "untitled://untitled/.vscode/settings.json",
+            "path": "/.vscode/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "isEdit": true
+        },
+        {
+          "value": "{\n  \"github.copilot.enable\": {\n    \"*\": true,\n    \"yaml\": true,\n    \"plaintext\": true,\n    \"markdown\": true,\n    \"python\": true,\n    \"json\": true\n  },\n  \"github.copilot.advanced\": {\n    \"secret_key\": \"default\",\n    \"length\": 500,\n    \"temperature\": \"\",\n    \"top_p\": \"\",\n    \"stop\": [\"<|endoftext|>\"]\n  },\n  \"github.copilot.chat.enabled\": true,\n  \"github.copilot.chat.welcomeMessage\": \"first\",\n  \n  // Azure specific settings\n  \"azure.resourceFilter\": null,\n  \"azure.showSignedInEmail\": true,\n  \"azure.tenant\": \"\",\n  \n  // Python settings for better Azure development\n  \"python.defaultInterpreterPath\": \"python\",\n  \"python.linting.enabled\": true,\n  \"python.linting.pylintEnabled\": true,\n  \n  // Enable auto-suggestions\n  \"editor.inlineSuggest.enabled\": true,\n  \"editor.suggestSelection\": \"first\"\n}\n````\n\n### [extensions.json](untitled://untitled/.vscode/extensions.json)\n\nRecommend essential extensions for GitHub Copilot and Azure development.\n\n````json\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/settings.json",
+            "external": "untitled://untitled/.vscode/settings.json",
+            "path": "/.vscode/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "{\n  \"github.copilot.enable\": {\n    \"*\": true,\n    \"yaml\": true,\n    \"plaintext\": true,\n    \"markdown\": true,\n    \"python\": true,\n    \"json\": true\n  },\n  \"github.copilot.advanced\": {\n    \"secret_key\": \"default\",\n    \"length\": 500,\n    \"temperature\": \"\",\n    \"top_p\": \"\",\n    \"stop\": [\"<|endoftext|>\"]\n  },\n  \"github.copilot.chat.enabled\": true,\n  \"github.copilot.chat.welcomeMessage\": \"first\",\n  \n  // Azure specific settings\n  \"azure.resourceFilter\": null,\n  \"azure.showSignedInEmail\": true,\n  \"azure.tenant\": \"\",\n  \n  // Python settings for better Azure development\n  \"python.defaultInterpreterPath\": \"python\",\n  \"python.linting.enabled\": true,\n  \"python.linting.pylintEnabled\": true,\n  \n  // Enable auto-suggestions\n  \"editor.inlineSuggest.enabled\": true,\n  \"editor.suggestSelection\": \"first\"\n}\n",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        },
+        {
+          "id": "a2934835-e85d-40b3-90fb-fdaba24eb38a",
+          "kind": "undoStop"
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "untitled://untitled/.vscode/extensions.json",
+            "path": "/.vscode/extensions.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "isEdit": true
+        },
+        {
+          "value": "{\n  \"recommendations\": [\n    \"github.copilot\",\n    \"github.copilot-chat\",\n    \"ms-vscode.azure-account\",\n    \"ms-azuretools.azure-dev\",\n    \"ms-python.python\",\n    \"ms-azuretools.vscode-azureresourcegroups\",\n    \"ms-azuretools.vscode-azurefunctions\",\n    \"ms-azuretools.vscode-cosmosdb\"\n  ]\n}\n````\n\n**Note**: After creating these files, reload VS Code and sign in to GitHub Copilot through the Command Palette (`Ctrl+Shift+P` → \"GitHub Copilot: Sign In\"). You'll also need to sign in to Azure through the Azure Account extension.",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "untitled://untitled/.vscode/extensions.json",
+            "path": "/.vscode/extensions.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "{",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 2
+                }
+              }
+            ],
+            [
+              {
+                "text": "  \"recommendations\": [",
+                "range": {
+                  "startLineNumber": 2,
+                  "startColumn": 1,
+                  "endLineNumber": 2,
+                  "endColumn": 23
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"github.copilot\",",
+                "range": {
+                  "startLineNumber": 3,
+                  "startColumn": 1,
+                  "endLineNumber": 3,
+                  "endColumn": 24
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"github.copilot-chat\",",
+                "range": {
+                  "startLineNumber": 4,
+                  "startColumn": 1,
+                  "endLineNumber": 4,
+                  "endColumn": 40
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-vscode.azure-account\",",
+                "range": {
+                  "startLineNumber": 5,
+                  "startColumn": 1,
+                  "endLineNumber": 5,
+                  "endColumn": 29
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-azuretools.azure-dev\",",
+                "range": {
+                  "startLineNumber": 6,
+                  "startColumn": 1,
+                  "endLineNumber": 6,
+                  "endColumn": 5
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-python.python\",",
+                "range": {
+                  "startLineNumber": 7,
+                  "startColumn": 1,
+                  "endLineNumber": 7,
+                  "endColumn": 31
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-azuretools.vscode-azureresourcegroups\",",
+                "range": {
+                  "startLineNumber": 8,
+                  "startColumn": 1,
+                  "endLineNumber": 8,
+                  "endColumn": 30
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-azuretools.vscode-azurefunctions\",",
+                "range": {
+                  "startLineNumber": 9,
+                  "startColumn": 1,
+                  "endLineNumber": 9,
+                  "endColumn": 4
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-azuretools.vscode-cosmosdb\",",
+                "range": {
+                  "startLineNumber": 10,
+                  "startColumn": 1,
+                  "endLineNumber": 10,
+                  "endColumn": 2
+                }
+              }
+            ],
+            [
+              {
+                "text": "    \"ms-vscode.vscode-typescript-next\",",
+                "range": {
+                  "startLineNumber": 11,
+                  "startColumn": 1,
+                  "endLineNumber": 11,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n    \"esbenp.prettier-vscode\"",
+                "range": {
+                  "startLineNumber": 12,
+                  "startColumn": 1,
+                  "endLineNumber": 12,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  ],",
+                "range": {
+                  "startLineNumber": 13,
+                  "startColumn": 1,
+                  "endLineNumber": 13,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  \"unwantedRecommendations\": [",
+                "range": {
+                  "startLineNumber": 14,
+                  "startColumn": 1,
+                  "endLineNumber": 14,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n    \"extension.id.to.exclude\"",
+                "range": {
+                  "startLineNumber": 15,
+                  "startColumn": 1,
+                  "endLineNumber": 15,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n  ]",
+                "range": {
+                  "startLineNumber": 16,
+                  "startColumn": 1,
+                  "endLineNumber": 16,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n}",
+                "range": {
+                  "startLineNumber": 17,
+                  "startColumn": 1,
+                  "endLineNumber": 17,
+                  "endColumn": 1
+                }
+              }
+            ],
+            [
+              {
+                "text": "\n",
+                "range": {
+                  "startLineNumber": 18,
+                  "startColumn": 1,
+                  "endLineNumber": 18,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        }
+      ],
+      "responseId": "response_a92d8008-52c8-49eb-a193-b4768129f4bd",
+      "result": {
+        "timings": {
+          "firstProgress": 3643,
+          "totalElapsed": 14534
+        },
+        "metadata": {
+          "edits": {
+            "workingSet": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "fsPath": "/Users/tangjiubin/markov_chain.py",
+                  "external": "file:///Users/tangjiubin/markov_chain.py",
+                  "path": "/Users/tangjiubin/markov_chain.py",
+                  "scheme": "file"
+                },
+                "text": "import numpy as np\n\nmatrix = np.matrix([[0.9, 0.075, 0.025],\n                    [0.15, 0.8, 0.05],\n                    [0.25, 0.25, 0.5]], dtype=float)\nvector1 = np.matrix([[0.1, 0.4, 0.5]], dtype=float)\n\nfor i in range(200):\n    vector1 = vector1 * matrix\n    print('Courrent round: {}'.format(i+1))\n    print(vector1)",
+                "languageId": "python",
+                "version": 8,
+                "state": 0
+              }
+            ],
+            "promptInstructions": [],
+            "request": "The user has provided the following files as input. Always make changes to these files unless the user asks to create a new file.\nUntitled files are files that are not yet named. Make changes to them like regular files.\n<file>\n```python\n# filepath: /Users/tangjiubin/markov_chain.py\nimport numpy as np\n\nmatrix = np.matrix([[0.9, 0.075, 0.025],\n                    [0.15, 0.8, 0.05],\n                    [0.25, 0.25, 0.5]], dtype=float)\nvector1 = np.matrix([[0.1, 0.4, 0.5]], dtype=float)\n\nfor i in range(200):\n    vector1 = vector1 * matrix\n    print('Courrent round: {}'.format(i+1))\n    print(vector1)\n```\n</file>\n<file-selection>\n```python\n# filepath: /Users/tangjiubin/markov_chain.py\nimport numpy as np\n\nmatrix = np.matrix([[0.9, 0.075, 0.025],\n                    [0.15, 0.8, 0.05],\n                    [0.25, 0.25, 0.5]], dtype=float)\nvector1 = np.matrix([[0.1, 0.4, 0.5]], dtype=float)\n\nfor i in range(200):\n    vector1 = vector1 * matrix\n    print('Courrent round: {}'.format(i+1))\n    print(vector1)\n```\n</file-selection>\n<reminder>\nAvoid repeating existing code, instead use a line comment with `...existing code...` to represent regions of unchanged code.\nThe code block for each file being edited must start with a comment containing the filepath. This includes Markdown code blocks.\nFor existing files, make sure the filepath exactly matches the filepath of the original file.\nWhen suggesting to create new files, pick a location inside `untitled://untitled`.\n</reminder>\n<prompt>\nhow to open github copilot for azure\n</prompt>\n",
+            "response": "I understand you want to enable GitHub Copilot for Azure development. Since you have a Python file, I'll show you how to configure VS Code settings to activate GitHub Copilot and Azure extensions.\n\n## Step-by-step approach:\n\n1. **Configure GitHub Copilot extension settings**\n2. **Enable Azure extensions**\n3. **Set up language-specific configurations for better Copilot suggestions**\n\n### untitled://untitled/.vscode/settings.json\n\nCreate a workspace settings file to configure GitHub Copilot and Azure extensions.\n\n````json\n// filepath: untitled://untitled/.vscode/settings.json\n{\n  \"github.copilot.enable\": {\n    \"*\": true,\n    \"yaml\": true,\n    \"plaintext\": true,\n    \"markdown\": true,\n    \"python\": true,\n    \"json\": true\n  },\n  \"github.copilot.advanced\": {\n    \"secret_key\": \"default\",\n    \"length\": 500,\n    \"temperature\": \"\",\n    \"top_p\": \"\",\n    \"stop\": [\"<|endoftext|>\"]\n  },\n  \"github.copilot.chat.enabled\": true,\n  \"github.copilot.chat.welcomeMessage\": \"first\",\n  \n  // Azure specific settings\n  \"azure.resourceFilter\": null,\n  \"azure.showSignedInEmail\": true,\n  \"azure.tenant\": \"\",\n  \n  // Python settings for better Azure development\n  \"python.defaultInterpreterPath\": \"python\",\n  \"python.linting.enabled\": true,\n  \"python.linting.pylintEnabled\": true,\n  \n  // Enable auto-suggestions\n  \"editor.inlineSuggest.enabled\": true,\n  \"editor.suggestSelection\": \"first\"\n}\n````\n\n### untitled://untitled/.vscode/extensions.json\n\nRecommend essential extensions for GitHub Copilot and Azure development.\n\n````json\n// filepath: untitled://untitled/.vscode/extensions.json\n{\n  \"recommendations\": [\n    \"github.copilot\",\n    \"github.copilot-chat\",\n    \"ms-vscode.azure-account\",\n    \"ms-azuretools.azure-dev\",\n    \"ms-python.python\",\n    \"ms-azuretools.vscode-azureresourcegroups\",\n    \"ms-azuretools.vscode-azurefunctions\",\n    \"ms-azuretools.vscode-cosmosdb\"\n  ]\n}\n````\n\n**Note**: After creating these files, reload VS Code and sign in to GitHub Copilot through the Command Palette (`Ctrl+Shift+P` → \"GitHub Copilot: Sign In\"). You'll also need to sign in to Azure through the Azure Account extension."
+          },
+          "codeBlocks": [
+            {
+              "code": "{\n  \"github.copilot.enable\": {\n    \"*\": true,\n    \"yaml\": true,\n    \"plaintext\": true,\n    \"markdown\": true,\n    \"python\": true,\n    \"json\": true\n  },\n  \"github.copilot.advanced\": {\n    \"secret_key\": \"default\",\n    \"length\": 500,\n    \"temperature\": \"\",\n    \"top_p\": \"\",\n    \"stop\": [\"<|endoftext|>\"]\n  },\n  \"github.copilot.chat.enabled\": true,\n  \"github.copilot.chat.welcomeMessage\": \"first\",\n  \n  // Azure specific settings\n  \"azure.resourceFilter\": null,\n  \"azure.showSignedInEmail\": true,\n  \"azure.tenant\": \"\",\n  \n  // Python settings for better Azure development\n  \"python.defaultInterpreterPath\": \"python\",\n  \"python.linting.enabled\": true,\n  \"python.linting.pylintEnabled\": true,\n  \n  // Enable auto-suggestions\n  \"editor.inlineSuggest.enabled\": true,\n  \"editor.suggestSelection\": \"first\"\n}\n",
+              "resource": {
+                "$mid": 1,
+                "fsPath": "/.vscode/settings.json",
+                "external": "untitled://untitled/.vscode/settings.json",
+                "path": "/.vscode/settings.json",
+                "scheme": "untitled",
+                "authority": "untitled"
+              },
+              "language": "json",
+              "markdownBeforeBlock": "I understand you want to enable GitHub Copilot for Azure development. Since you have a Python file, I'll show you how to configure VS Code settings to activate GitHub Copilot and Azure extensions.\n\n## Step-by-step approach:\n\n1. **Configure GitHub Copilot extension settings**\n2. **Enable Azure extensions**\n3. **Set up language-specific configurations for better Copilot suggestions**\n\n### [settings.json](untitled://untitled/.vscode/settings.json)\n\nCreate a workspace settings file to configure GitHub Copilot and Azure extensions.\n\n"
+            },
+            {
+              "code": "{\n  \"recommendations\": [\n    \"github.copilot\",\n    \"github.copilot-chat\",\n    \"ms-vscode.azure-account\",\n    \"ms-azuretools.azure-dev\",\n    \"ms-python.python\",\n    \"ms-azuretools.vscode-azureresourcegroups\",\n    \"ms-azuretools.vscode-azurefunctions\",\n    \"ms-azuretools.vscode-cosmosdb\"\n  ]\n}\n",
+              "resource": {
+                "$mid": 1,
+                "fsPath": "/.vscode/extensions.json",
+                "external": "untitled://untitled/.vscode/extensions.json",
+                "path": "/.vscode/extensions.json",
+                "scheme": "untitled",
+                "authority": "untitled"
+              },
+              "language": "json",
+              "markdownBeforeBlock": "\n### [extensions.json](untitled://untitled/.vscode/extensions.json)\n\nRecommend essential extensions for GitHub Copilot and Azure development.\n\n"
+            }
+          ],
+          "modelMessageId": "e07ceb65-9b6d-433c-94c9-8c6c93cbd7ed",
+          "responseId": "b84e1f26-aed5-4aea-afbb-bbb5f2a54e73",
+          "sessionId": "7b3854d8-9cf8-49bb-a916-bfb0e0b4ec5a",
+          "agentId": "github.copilot.editingSession"
+        }
+      },
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.editingSession",
+        "description": "Edit files in your workspace",
+        "when": "!config.chat.edits2.enabled",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "edit"
+        ],
+        "slashCommands": [],
+        "disambiguation": []
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1757735093458
+    },
+    {
+      "requestId": "request_1c75da1c-e572-4f53-bad2-3def189bb8e1",
+      "message": {
+        "parts": [
+          {
+            "range": {
+              "start": 0,
+              "endExclusive": 36
+            },
+            "editorRange": {
+              "startLineNumber": 1,
+              "startColumn": 1,
+              "endLineNumber": 1,
+              "endColumn": 37
+            },
+            "text": "how to find conda installed on linux",
+            "kind": "text"
+          }
+        ],
+        "text": "how to find conda installed on linux"
+      },
+      "variableData": {
+        "variables": [
+          {
+            "kind": "file",
+            "id": "vscode.implicit.viewport",
+            "name": "file:extensions.json",
+            "value": {
+              "uri": {
+                "$mid": 1,
+                "fsPath": "/.vscode/extensions.json",
+                "external": "chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D",
+                "path": "/.vscode/extensions.json",
+                "scheme": "chat-editing-snapshot-text-model",
+                "query": "{\"sessionId\":\"7e70ce85-6300-47ba-830b-5c419fc3ecca\",\"requestId\":\"request_e9ccc92e-6187-43ee-bd63-045b99f5f815\",\"undoStop\":\"d19944f6-f46c-4e17-911b-79a8e843c7c0\"}"
+              },
+              "range": {
+                "startLineNumber": 1,
+                "startColumn": 1,
+                "endLineNumber": 1,
+                "endColumn": 1
+              }
+            },
+            "modelDescription": "User's current visible code"
+          }
+        ]
+      },
+      "response": [
+        {
+          "value": "I'll show you how to find conda installations on Linux. Since you have an empty extensions.json file, I'll add relevant extensions for Python/conda development.\n\n## Step-by-step approach:\n\n1. **Add Python and conda-related extensions to help with conda environment management**\n2. **The extensions will provide conda detection and environment switching capabilities**\n\n### [extensions.json](chat-editing-snapshot-text-model:/.vscode/extensions.json)\n\nAdd extensions that help with conda environment detection and Python development on Linux.\n\n````jsonc\n",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "id": "062e79dc-598f-4082-bdaf-17c67f6eae9b",
+          "kind": "undoStop"
+        },
+        {
+          "kind": "codeblockUri",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D",
+            "path": "/.vscode/extensions.json",
+            "scheme": "chat-editing-snapshot-text-model",
+            "query": "{\"sessionId\":\"7e70ce85-6300-47ba-830b-5c419fc3ecca\",\"requestId\":\"request_e9ccc92e-6187-43ee-bd63-045b99f5f815\",\"undoStop\":\"d19944f6-f46c-4e17-911b-79a8e843c7c0\"}"
+          },
+          "isEdit": true
+        },
+        {
+          "value": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-python.vscode-pylance\",\n    \"conda-incubator.conda-pack\",\n    \"ms-toolsai.jupyter\",\n    \"ms-python.black-formatter\"\n  ]\n}\n````\n\n**To find conda on Linux, use these terminal commands:**\n\n```bash\n# Check if conda is in PATH\nwhich conda\n\n# Check conda version if installed\nconda --version\n\n# Find conda installations\nfind /home -name \"conda\" -type f 2>/dev/null\nfind /opt -name \"conda\" -type f 2>/dev/null\nfind /usr -name \"conda\" -type f 2>/dev/null\n\n# Common conda locations\nls -la ~/anaconda3/bin/conda\nls -la ~/miniconda3/bin/conda\nls -la /opt/anaconda3/bin/conda\nls -la /opt/miniconda3/bin/conda\n\n# Check environment variables\necho $CONDA_PREFIX\necho $CONDA_DEFAULT_ENV\n```\n\nThe Python extension will automatically detect conda environments once installed.",
+          "supportThemeIcons": false,
+          "supportHtml": false
+        },
+        {
+          "kind": "textEditGroup",
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D",
+            "path": "/.vscode/extensions.json",
+            "scheme": "chat-editing-snapshot-text-model",
+            "query": "{\"sessionId\":\"7e70ce85-6300-47ba-830b-5c419fc3ecca\",\"requestId\":\"request_e9ccc92e-6187-43ee-bd63-045b99f5f815\",\"undoStop\":\"d19944f6-f46c-4e17-911b-79a8e843c7c0\"}"
+          },
+          "edits": [
+            [],
+            [
+              {
+                "text": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-python.vscode-pylance\",\n    \"conda-incubator.conda-pack\",\n    \"ms-toolsai.jupyter\",\n    \"ms-python.black-formatter\"\n  ]\n}\n",
+                "range": {
+                  "startLineNumber": 1,
+                  "startColumn": 1,
+                  "endLineNumber": 1,
+                  "endColumn": 1
+                }
+              }
+            ],
+            []
+          ],
+          "done": true
+        }
+      ],
+      "responseId": "response_ed945cc2-70cf-4682-9c9d-63dcd34dd443",
+      "result": {
+        "timings": {
+          "firstProgress": 4616,
+          "totalElapsed": 11822
+        },
+        "metadata": {
+          "edits": {
+            "workingSet": [
+              {
+                "uri": {
+                  "$mid": 1,
+                  "fsPath": "/.vscode/extensions.json",
+                  "external": "chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D",
+                  "path": "/.vscode/extensions.json",
+                  "scheme": "chat-editing-snapshot-text-model",
+                  "query": "{\"sessionId\":\"7e70ce85-6300-47ba-830b-5c419fc3ecca\",\"requestId\":\"request_e9ccc92e-6187-43ee-bd63-045b99f5f815\",\"undoStop\":\"d19944f6-f46c-4e17-911b-79a8e843c7c0\"}"
+                },
+                "text": "",
+                "languageId": "jsonc",
+                "version": 1,
+                "state": 1
+              }
+            ],
+            "promptInstructions": [],
+            "request": "The user has provided the following files as input. Always make changes to these files unless the user asks to create a new file.\nUntitled files are files that are not yet named. Make changes to them like regular files.\n<file>\n```jsonc\n// filepath: chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D\n\n```\n</file>\n\n<reminder>\nAvoid repeating existing code, instead use a line comment with `...existing code...` to represent regions of unchanged code.\nThe code block for each file being edited must start with a comment containing the filepath. This includes Markdown code blocks.\nFor existing files, make sure the filepath exactly matches the filepath of the original file.\nWhen suggesting to create new files, pick a location inside `untitled://untitled`.\n</reminder>\n<prompt>\nhow to find conda installed on linux\n</prompt>\n",
+            "response": "I'll show you how to find conda installations on Linux. Since you have an empty extensions.json file, I'll add relevant extensions for Python/conda development.\n\n## Step-by-step approach:\n\n1. **Add Python and conda-related extensions to help with conda environment management**\n2. **The extensions will provide conda detection and environment switching capabilities**\n\n### chat-editing-snapshot-text-model:/.vscode/extensions.json\n\nAdd extensions that help with conda environment detection and Python development on Linux.\n\n````jsonc\n// filepath: chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D\n{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-python.vscode-pylance\",\n    \"conda-incubator.conda-pack\",\n    \"ms-toolsai.jupyter\",\n    \"ms-python.black-formatter\"\n  ]\n}\n````\n\n**To find conda on Linux, use these terminal commands:**\n\n```bash\n# Check if conda is in PATH\nwhich conda\n\n# Check conda version if installed\nconda --version\n\n# Find conda installations\nfind /home -name \"conda\" -type f 2>/dev/null\nfind /opt -name \"conda\" -type f 2>/dev/null\nfind /usr -name \"conda\" -type f 2>/dev/null\n\n# Common conda locations\nls -la ~/anaconda3/bin/conda\nls -la ~/miniconda3/bin/conda\nls -la /opt/anaconda3/bin/conda\nls -la /opt/miniconda3/bin/conda\n\n# Check environment variables\necho $CONDA_PREFIX\necho $CONDA_DEFAULT_ENV\n```\n\nThe Python extension will automatically detect conda environments once installed."
+          },
+          "codeBlocks": [
+            {
+              "code": "{\n  \"recommendations\": [\n    \"ms-python.python\",\n    \"ms-python.vscode-pylance\",\n    \"conda-incubator.conda-pack\",\n    \"ms-toolsai.jupyter\",\n    \"ms-python.black-formatter\"\n  ]\n}\n",
+              "resource": {
+                "$mid": 1,
+                "fsPath": "/.vscode/extensions.json",
+                "external": "chat-editing-snapshot-text-model:/.vscode/extensions.json?%7B%22sessionId%22%3A%227e70ce85-6300-47ba-830b-5c419fc3ecca%22%2C%22requestId%22%3A%22request_e9ccc92e-6187-43ee-bd63-045b99f5f815%22%2C%22undoStop%22%3A%22d19944f6-f46c-4e17-911b-79a8e843c7c0%22%7D",
+                "path": "/.vscode/extensions.json",
+                "scheme": "chat-editing-snapshot-text-model",
+                "query": "{\"sessionId\":\"7e70ce85-6300-47ba-830b-5c419fc3ecca\",\"requestId\":\"request_e9ccc92e-6187-43ee-bd63-045b99f5f815\",\"undoStop\":\"d19944f6-f46c-4e17-911b-79a8e843c7c0\"}"
+              },
+              "language": "jsonc",
+              "markdownBeforeBlock": "I'll show you how to find conda installations on Linux. Since you have an empty extensions.json file, I'll add relevant extensions for Python/conda development.\n\n## Step-by-step approach:\n\n1. **Add Python and conda-related extensions to help with conda environment management**\n2. **The extensions will provide conda detection and environment switching capabilities**\n\n### [extensions.json](chat-editing-snapshot-text-model:/.vscode/extensions.json)\n\nAdd extensions that help with conda environment detection and Python development on Linux.\n\n"
+            },
+            {
+              "code": "# Check if conda is in PATH\nwhich conda\n\n# Check conda version if installed\nconda --version\n\n# Find conda installations\nfind /home -name \"conda\" -type f 2>/dev/null\nfind /opt -name \"conda\" -type f 2>/dev/null\nfind /usr -name \"conda\" -type f 2>/dev/null\n\n# Common conda locations\nls -la ~/anaconda3/bin/conda\nls -la ~/miniconda3/bin/conda\nls -la /opt/anaconda3/bin/conda\nls -la /opt/miniconda3/bin/conda\n\n# Check environment variables\necho $CONDA_PREFIX\necho $CONDA_DEFAULT_ENV\n",
+              "language": "bash",
+              "markdownBeforeBlock": "\n**To find conda on Linux, use these terminal commands:**\n\n"
+            }
+          ],
+          "modelMessageId": "74d0ad53-5780-41e7-9dfe-7d250b322eff",
+          "responseId": "c7b7aeb4-a291-49b5-ae37-3871db9cedc6",
+          "sessionId": "7b3854d8-9cf8-49bb-a916-bfb0e0b4ec5a",
+          "agentId": "github.copilot.editingSession"
+        }
+      },
+      "followups": [],
+      "isCanceled": false,
+      "agent": {
+        "extensionId": {
+          "value": "GitHub.copilot-chat",
+          "_lower": "github.copilot-chat"
+        },
+        "publisherDisplayName": "GitHub",
+        "extensionPublisherId": "GitHub",
+        "extensionDisplayName": "GitHub Copilot Chat",
+        "id": "github.copilot.editingSession",
+        "description": "Edit files in your workspace",
+        "when": "!config.chat.edits2.enabled",
+        "metadata": {
+          "themeIcon": {
+            "id": "copilot"
+          },
+          "hasFollowups": false,
+          "supportIssueReporting": false
+        },
+        "name": "GitHubCopilot",
+        "fullName": "GitHub Copilot",
+        "isDefault": true,
+        "locations": [
+          "panel"
+        ],
+        "modes": [
+          "edit"
+        ],
+        "slashCommands": [],
+        "disambiguation": []
+      },
+      "contentReferences": [],
+      "codeCitations": [],
+      "timestamp": 1757735694950,
+      "editedFileEvents": [
+        {
+          "eventKind": 3,
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/settings.json",
+            "external": "untitled://untitled/.vscode/settings.json",
+            "path": "/.vscode/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          }
+        },
+        {
+          "eventKind": 3,
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/.vscode/extensions.json",
+            "external": "untitled://untitled/.vscode/extensions.json",
+            "path": "/.vscode/extensions.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          }
+        },
+        {
+          "eventKind": 1,
+          "uri": {
+            "$mid": 1,
+            "fsPath": "/settings.json",
+            "external": "untitled://untitled/settings.json",
+            "path": "/settings.json",
+            "scheme": "untitled",
+            "authority": "untitled"
+          }
+        }
+      ]
+    }
+  ],
+  "sessionId": "7e70ce85-6300-47ba-830b-5c419fc3ecca",
+  "creationDate": 1757239733061,
+  "isImported": false,
+  "lastMessageDate": 1757735694951
+}
